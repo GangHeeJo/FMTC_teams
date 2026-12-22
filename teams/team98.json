@@ -1,1 +1,1 @@
-{"team": 98, "user": "ganghee1245", "ip": "10.10.180.18", "ssh": "ssh ganghee1245@10.10.180.18", "ssh_active": false, "host": "BOOK-S5JNKNEIOB", "ros_domain_id": "92", "updated": "2026-12-23T08:21:58+09:00", "step": "4 기준값 보정", "status": "진행 중", "step_time": "2026-12-23T08:23:42+09:00"}
+{"team": 98, "user": "ganghee1245", "ip": "10.10.180.18", "ssh": "ssh ganghee1245@10.10.180.18", "ssh_active": false, "host": "BOOK-S5JNKNEIOB", "ros_domain_id": "92", "updated": "2026-12-23T08:21:58+09:00", "step": "4 기준값 보정", "status": "건너뜀/실패", "step_time": "2026-12-23T08:23:53+09:00"}
