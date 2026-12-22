@@ -1,1 +1,1 @@
-{"team": 98, "user": "ganghee1245", "ip": "10.10.180.18", "ssh": "ssh ganghee1245@10.10.180.18", "ssh_active": false, "host": "BOOK-S5JNKNEIOB", "ros_domain_id": "92", "updated": "2026-12-23T08:19:43+09:00", "step": "3 센서 보정", "status": "실패", "step_time": "2026-12-23T08:21:22+09:00"}
+{"team": 98, "user": "ganghee1245", "ip": "10.10.180.18", "ssh": "ssh ganghee1245@10.10.180.18", "ssh_active": false, "host": "BOOK-S5JNKNEIOB", "ros_domain_id": "92", "updated": "2026-12-23T08:19:43+09:00", "step": "5 튜닝", "status": "중간에 멈춤", "step_time": "2026-12-23T08:21:36+09:00"}
