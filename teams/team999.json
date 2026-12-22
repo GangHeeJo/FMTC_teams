@@ -1,1 +1,1 @@
-{"team": 999, "user": "turtle01", "ip": "10.10.180.37", "ssh": "ssh turtle01@10.10.180.37", "ssh_active": true, "host": "fmtc01", "ros_domain_id": "", "updated": "2026-12-23T08:29:39+09:00", "step": "0 ssh 등록", "status": "완료", "step_time": "2026-12-23T08:29:39+09:00"}
+{"team": 999, "user": "turtle01", "ip": "10.10.180.37", "ssh": "ssh turtle01@10.10.180.37", "ssh_active": true, "host": "fmtc01", "ros_domain_id": "", "updated": "2026-12-23T08:29:39+09:00", "step": "5 시험 주행 6/6", "status": "진행 중", "step_time": "2026-12-23T08:29:56+09:00"}
