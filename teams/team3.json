@@ -1,0 +1,1 @@
+{"team": 3, "user": "team3", "ip": "10.10.180.43", "ssh": "ssh team3@10.10.180.43", "ssh_active": true, "host": "team3", "ros_domain_id": "65", "updated": "2026-12-23T10:00:00+09:00", "dev": "아두이노O 라이다O 앞캠O 차선캠O", "step": "직접 등록(읽기만)", "status": "자체 코드로 주행 중", "step_time": "2026-12-23T10:00:00+09:00"}
